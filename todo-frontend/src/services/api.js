@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const BASE_URL = 'http://localhost:3000'
+const BASE_URL = 'https://todo-app-production-49c0.up.railway.app'
 
 // ── Axios instance ──────────────────────────────────────────────────────────
 const api = axios.create({
